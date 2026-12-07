@@ -1,6 +1,7 @@
 import { useState } from "react"
 import "./App.css"
 import { SampleButton } from "./components/SampleButton"
+import { SampleForm } from "./components/SampleForm"
 
 function App() {
   const [count, setCount] = useState(0)
@@ -13,6 +14,7 @@ function App() {
       <p>Count: {count}</p>
       <h2 className={count > 10 ? "red" : ""}>React 楽しいな</h2>
       <SampleButton text="サンプルボタン" />
+      <SampleForm />
     </>
   )
 }
